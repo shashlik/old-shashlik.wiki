@@ -15,7 +15,7 @@ the list of sources that are necessary to build Shashlik. For each component
 below you should be able to just cut and paste the command lines into a shell.
 
 The source trees should be placed next to each other in a common subdirectory,
-e.g. $HOME/SHASHLIK or something similar.  In the rest of this file we will
+e.g. ```$HOME/SHASHLIK``` or something similar.  In the rest of this file we will
 assume that you are using this location.  If not, you will have to adjust the
 instructions below accordingly.
 ```
@@ -33,7 +33,7 @@ at this level (see below under Building the sources).
 Then proceed to download the git and svn repositories as follows.  
 
 
-1. The 9 repositories from the Shashlik project on github.
+###1. The 9 repositories from the Shashlik project on github.
 
 Shashlik has 8 repos from the Google Android sources copied into Github. These
 8 repos are Dalvik, Android Core, Android Libcore, Frameworks Native, Frameworks Base,
@@ -56,7 +56,7 @@ will need to give your username and password to clone them.
   git clone --branch shashlik-kitkat https://github.com/shashlik/android-telephony.git
   git clone --branch shashlik-kitkat https://github.com/shashlik/android-skia.git
 ```
-2. Safe-IOP
+###2. Safe-IOP
 
 Safe IOP is also a Google library which is described like this on the project
 home page at https://code.google.com/p/safe-iop/:
