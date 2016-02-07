@@ -76,7 +76,7 @@ We will use a specific release, in this case 0.3.1, to get a stable platform.
 This is the reason for the svn switch.
 
 
-3. Bionic
+###3. Bionic
 
 Bionic is a derivation of the BSD's standard C library code that was
 originally developed by Google for their Android[2] operating system
@@ -99,7 +99,7 @@ We use the kitkat tag for this one, meaning you need to run:
 Which will leave you with a detached head
 
 
-4. OpenSSL
+###4. OpenSSL
 
 openssl is the premiere secure socket layer library used by free software projects,
 and android has made certain modifications to it which makes it difficult to simply
@@ -110,7 +110,7 @@ use the one provided by most linux distributions. So, we use theit modified vers
   git checkout android-4.4.4_r2.0.1
   cd ..
 ```
-5. ext libraries
+###5. ext libraries
 
 A set of java libraries used by android and packed together into one jar.
 ```
@@ -142,7 +142,7 @@ for all of the above:
   git checkout android-4.4.4_r2.0.1
   cd ..
 ```
-6. jni requirements
+###6. jni requirements
 ```
   git clone https://android.googlesource.com/platform/frameworks/opt/net/voip
   git clone https://android.googlesource.com/platform/external/liblzf
@@ -190,7 +190,7 @@ for all of the above:
   git checkout android-4.4.4_r2.0.1
   cd ..
 ```
-7. Graphics assistance libraries
+###7. Graphics assistance libraries
 
 These libraries are an attempt to get SurfaceFlinger to work on normal Linux, and so
 we piggyback on that work. Minor changes have been made to the drm_gralloc module, and
@@ -210,14 +210,14 @@ which of course aligns very well with our efforts.
   git clone git://git.linaro.org/people/benjamin.gaignard/gralloc.git
   git clone https://github.com/shashlik/hwcomposer-linaro.git hwcomposer
 ```
-8. Gentroid
+###8. Gentroid
 
 This code is a clone and modification of the gentroid code, used in the leinir2 branch
 to build jni
 ```
   git clone https://github.com/shashlik/gentroid-frameworks-base.git
 ```
-9. JarJar
+###9. JarJar
 
 This is a tool used for doing modifications to jar files, such as relocating packages
 to other sub-domains (for example, org.conscrypt.* becomes com.android.conscrypt...).
@@ -251,8 +251,7 @@ distribution on how to install this. As far as we know there are no
 distribution specific problems or peculiarities.
 
 
-Prerequisites
--------------
+###Prerequisites
 
 Aside from using a normal Linux development system (make, gcc, etc) you need
 a variety of components that might not be on everybodys computers:
@@ -354,8 +353,7 @@ all of our changes so that should be on master branch unless you are working
 on some new feature in a feature branch.
 
 
-Building
---------
+###Building
 
 Building Shashlik is slightly more complicated than building a normal source
 tree. This is because we are taking sources from the Android source tree and
