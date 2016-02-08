@@ -30,8 +30,7 @@ at this level (see below under Building the sources).
   mkdir src
   cd src
 ```
-Then proceed to download the git and svn repositories as follows.  
-
+Then proceed to download the ```git``` and ```svn``` repositories as follows.  
 
 ###1. The 9 repositories from the Shashlik project on github.
 
@@ -103,7 +102,7 @@ Which will leave you with a detached head
 
 openssl is the premiere secure socket layer library used by free software projects,
 and android has made certain modifications to it which makes it difficult to simply
-use the one provided by most linux distributions. So, we use theit modified version.
+use the one provided by most Linux distributions. So, we use theit modified version.
 ```
   git clone https://android.googlesource.com/platform/external/openssl
   cd openssl
@@ -112,7 +111,7 @@ use the one provided by most linux distributions. So, we use theit modified vers
 ```
 ###5. ext libraries
 
-A set of java libraries used by android and packed together into one jar.
+A set of Java libraries used by android and packed together into one jar.
 ```
   git clone https://android.googlesource.com/platform/external/nist-sip
   git clone https://android.googlesource.com/platform/external/apache-http
@@ -121,7 +120,7 @@ A set of java libraries used by android and packed together into one jar.
   git clone https://android.googlesource.com/platform/external/okhttp
   git clone https://android.googlesource.com/platform/external/bouncycastle
 ```
-for all of the above:
+For all of the above:
 ```
   cd nist-sip
   git checkout android-4.4.4_r2.0.1
@@ -169,8 +168,8 @@ for all of the above:
   git checkout android-4.4.4_r2.0.1
   cd ..
   ```
-  We also require the Android 5.1 version of libhardware and master head of android
-  core (for libbase)
+  We also require the Android 5.1 version of ```libhardware``` and master head of android
+  core (for ```libbase```)
   ```
   git clone https://android.googlesource.com/platform/hardware/libhardware
   git clone https://android.googlesource.com/platform/system/core core-head
@@ -193,7 +192,7 @@ for all of the above:
 ###7. Graphics assistance libraries
 
 These libraries are an attempt to get SurfaceFlinger to work on normal Linux, and so
-we piggyback on that work. Minor changes have been made to the drm_gralloc module, and
+we piggyback on that work. Minor changes have been made to the ```drm_gralloc``` module, and
 until those are upstreamed or otherwise fixed, we keep a local clone of it.
 ```
   git clone https://android.googlesource.com/platform/hardware/libhardware_legacy
@@ -212,7 +211,7 @@ which of course aligns very well with our efforts.
 ```
 ###8. Gentroid
 
-This code is a clone and modification of the gentroid code, used in the leinir2 branch
+This code is a clone and modification of the gentroid code, used in the ```leinir2``` branch
 to build jni
 ```
   git clone https://github.com/shashlik/gentroid-frameworks-base.git
@@ -220,7 +219,7 @@ to build jni
 ###9. JarJar
 
 This is a tool used for doing modifications to jar files, such as relocating packages
-to other sub-domains (for example, org.conscrypt.* becomes com.android.conscrypt...).
+to other sub-domains (for example, ```org.conscrypt.*``` becomes ```com.android.conscrypt...```).
 
 Leave this file in the base source directory so the build system can find it. As google
 code is shutting down, this may need to relocate at some point (other mirrors exist,
@@ -289,7 +288,7 @@ a variety of components that might not be on everybodys computers:
    Note! All the libraries above must be 32bit versions, as they are used by the
    (always) 32 bit android runtime
 
-   for openSuse, you can run the following commands to get what you need:
+   for OpenSUSE, you can run the following commands to get what you need:
    ```
    sudo zypper install -t pattern devel_c_cpp devel_java devel_qt5 devel_kde_frameworks
    sudo zypper install libharfbuzz0-32bit libharfbuzz-icu0-32bit glibc-devel-32bit \
@@ -321,13 +320,12 @@ Shashlik top directory.
 In the rest of this document we shall use this variable in our examples.
 
 
-Branches
---------
+###Branches
 
 We are trying to minimize the changes in each component as much as
 possible. However some changes are necessary and cannot be avoided. So for
 each dependency that does need to be changed, we have created a branch called
-shashlik-kitkat. 
+```shashlik-kitkat```. 
 
 Some of the components have release tags that we are using so that we can have
 a stable build.  Here is a list of the branches and tags that we are using. If
