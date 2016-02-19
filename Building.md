@@ -30,7 +30,12 @@ at this level (see below under Building the sources).
   mkdir src
   cd src
 ```
-Then proceed to download the ```git``` and ```svn``` repositories as follows.  
+Then proceed to download the ```git``` and ```svn``` repositories as follows.
+
+To install `git` and `svn` on Ubuntu run :
+
+    sudo apt-get install subversion
+    sudo apt-get install git-core  
 
 ###1. The 9 repositories from the Shashlik project on github.
 
