@@ -330,7 +330,7 @@ In the rest of this document we shall use this variable in our examples.
 We are trying to minimize the changes in each component as much as
 possible. However some changes are necessary and cannot be avoided. So for
 each dependency that does need to be changed, we have created a branch called
-```shashlik-kitkat```. 
+`shashlik-kitkat`. 
 
 Some of the components have release tags that we are using so that we can have
 a stable build.  Here is a list of the branches and tags that we are using. If
